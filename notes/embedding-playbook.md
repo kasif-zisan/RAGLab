@@ -4,12 +4,6 @@
 
 ### Model selection
 
-Four candidates, all accepting at least 8192 input tokens, because our longest
-chunks run ~800 tokens and a 512-token model would have truncated a third of
-every one of them without raising anything.
-
-Benchmarked on **our real chunks, on the actual T4**, not on synthetic text:
-
 | model | tok/s (short chunks) | tok/s (long chunks) | dims | result |
 |---|---|---|---|---|
 | gte-modernbert-base | 25,564 | 19,291 | 768 | works |
